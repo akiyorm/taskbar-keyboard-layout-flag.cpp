@@ -3,9 +3,9 @@
 Replaces the Windows taskbar input language and keyboard layout indicator with a crisp, minimalist country flag.
 
 ## Overview
-| Disabled | Enabled |
-| :---: | :---: |
-| ![Disabled](https://i.imgur.com/eS8PeBa.png) | ![Enabled](https://i.imgur.com/HYsZyxR.png) |
+| Disabled | Enabled | DarkMode |
+| :---: | :---: | :---: |
+| ![Disabled](https://i.imgur.com/eS8PeBa.png) | ![Enabled](https://i.imgur.com/HYsZyxR.png) | ![Dark Mode Country Flags](https://i.imgur.com/K8tdMiB.png) |
 
 By default, Windows displays a two-line text abbreviation in the system tray to indicate the active input language and keyboard layout. This mod replaces that text indicator with a high-resolution, properly proportioned country flag while preserving native taskbar transparency, acrylic effects, and hover/click highlights.
 
@@ -25,7 +25,6 @@ Includes 24 custom-rendered flags in an authentic 3:2 aspect ratio (shown with *
 - **UK Flag Option for US Layout**: Optional setting to display the United Kingdom flag whenever the English (US) keyboard layout is active.
 - **3:2 Scale Presets**: Five size presets (1 to 5) that scale proportionally while maintaining a strict 3:2 flag ratio.
 - **Optional Dark Mode Palette**: Transforms shape-distinctive flags (`TR`, `US`, `UK`, `CA`, `KR`, `GR`) into a sleek deep dark grey and white monochrome palette while keeping color-dependent flags in their standard colors.
-- **Dark Mode Sample** (for UK Layout): ![Dark Mode Country Flags](https://i.imgur.com/K8tdMiB.png)
 
 ## Settings
 
